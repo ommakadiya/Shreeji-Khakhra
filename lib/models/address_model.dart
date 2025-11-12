@@ -11,6 +11,7 @@ class Address {
   final String state;
   final String type; // e.g., 'Home', 'Office'
 
+
   Address({
     required this.id,
     required this.fullName,
